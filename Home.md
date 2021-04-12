@@ -5,7 +5,6 @@ Emergency Response System
 
 [Demo Video Link - CLICK](https://www.youtube.com/watch?v=iYlG72C8V3k)
 
-
 ***
 
 Abstract
@@ -15,3 +14,15 @@ As viruses such as COVID are also outbreaks, the use of contactless UI is also a
 In the Minority Report, you may have seen the protagonist use both hands to manipulate the UI and solve problems.
 So, we used a non-contact UI using a hand with a movie motif, to dispatch an unmanned robot to the scene in a crime or emergency situation, and conceive a project to confirm and deliver the scene.
 When an emergency is detected through CCTV, an unmanned robot can be dispatched, so it is a project that helps in situations such as humans cannot go directly.
+
+Demo
+--------
+1. Situation detection with CCTV
+
+2. Real-time visibility of unmanned robots
+
+3. Capturing situations you need to look closely at
+
+4. SR function to show captured photos in high resolution
+
+5. Check how many situations have been resolved

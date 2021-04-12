@@ -11,5 +11,6 @@ Emergency Response System
 Abstract
 --------
 With the advent of the surreal era, various IT technologies are advancing.
-Accordingly, the usability of the non-contact UI is also attracting attention.
-It was created for the purpose of dispatching an unmanned robot to the site in a crime or emergency situation and confirming the site by using a non-contact UI using one hand as a motif of a minority report.
+As viruses such as COVID are also outbreaks, the use of contactless UI is also attracting attention.
+In the Minority Report, you may have seen the protagonist use both hands to manipulate the UI and solve problems.
+So, we used a non-contact UI using a hand with a movie motif, to dispatch an unmanned robot to the scene in a crime or emergency situation, and conceive a project to confirm and deliver the scene.

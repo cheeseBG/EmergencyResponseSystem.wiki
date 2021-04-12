@@ -86,3 +86,10 @@ To obtain ground truth data, we have manually annotated ~30K real-world images w
         if cv2.waitKey(5) & 0xFF == 27:
           break
     cap.release()
+
+## Our Hand Sign Algorithm
+
+1. Bent or Straight / threshold
+2. Right of Left
+
+이미지 추가

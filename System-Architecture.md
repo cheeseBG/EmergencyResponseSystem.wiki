@@ -1,9 +1,9 @@
-### System Architecture
+System Architecture
 --------
 
 IMG
 
-### Diagram
+Diagram
 --------
 Class Diagram
 

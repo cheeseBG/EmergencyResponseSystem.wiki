@@ -1,6 +1,10 @@
 ### Installation
 1. Clone this repository
 
+   ~~~
+   git clone https://github.com/cheeseBG/EmergencyResponseSystem 
+   ~~~
+
 2. Install the requirements
 ### Setting
 1. ESP32-CAM setting

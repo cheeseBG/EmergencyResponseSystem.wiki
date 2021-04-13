@@ -1,8 +1,9 @@
 ERS
 ---
 1. [EmergencyResponseSystem(ERS)](https://github.com/cheeseBG/EmergencyResponseSystem/wiki)
-2. [System Architecture](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/System-Architecture)
-3. [Getting Start](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Getting-Started)
+2. [Introduction](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Introduction)
+3. [System Architecture](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/System-Architecture)
+4. [Getting Start](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Getting-Started)
 
 Reference
 ---

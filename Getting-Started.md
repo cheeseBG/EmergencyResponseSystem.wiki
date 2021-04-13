@@ -1,4 +1,11 @@
 ### Installation
 1. Clone this repository
+
 2. Install the requirements
-3. ESP-32CAM setting
+### Setting
+1. ESP32-CAM setting
+2. ESP32-CAM URL setting
+3. Connect webcam to laptop
+### Run
+1. Run 'main.py'
+2. Access ESP32-CAM URL

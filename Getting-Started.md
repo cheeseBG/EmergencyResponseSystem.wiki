@@ -27,7 +27,7 @@
  
 4. Connect webcam to laptop
 
-      * ERS uses two cameras, a ***built-in camera in the laptop*** for hand sign and a ***webcam*** for on-site surveillance(cctv).
+      * ERS uses three cameras, a ***built-in camera in the laptop*** for hand sign, a ***webcam*** for on-site surveillance(cctv) and a ***ESP32-CAM*** for RC car.
 
 ### Run
 1. Run `main.py`

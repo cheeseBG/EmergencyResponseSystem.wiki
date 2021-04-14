@@ -12,7 +12,7 @@
    ~~~
 
 ### Setting
-1. ESP32-CAM setting
+1. RC car and  ESP32-CAM setting
  
       * Connect your **ESP32-CAM** to laptop and open `/Arduino_RC/RC_car/RC_car.ino`, <br/>
       change `ssid`, `password` string variables with your ***wifi ssid*** and ***wifi password*** (line 24, 25)

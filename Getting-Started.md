@@ -25,6 +25,7 @@
 3. Connect webcam to laptop
 
       * ERS uses two cameras, a ***built-in camera in the laptop*** for hand sign and a ***webcam*** for on-site surveillance(cctv).
+
 ### Run
-1. Run 'main.py'
-2. Access ESP32-CAM URL
+1. Run `main.py`
+2. From a web browser, access the ESP32-CAM URL.

@@ -60,7 +60,7 @@ In each residual block, the `constant scaling layers are placed after the last c
         cv2.imwrite("../../image/upscaled.png", result)
 
     except:
-        `print("error")
+        print("error")
 
 **Result**
 

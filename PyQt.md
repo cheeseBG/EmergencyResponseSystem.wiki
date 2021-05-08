@@ -1,11 +1,13 @@
-### _PyQt_
-***
+## PyQt
+
 PyQt refers to a **`framework`** that allows you to **`create GUI programs by connecting Python code to Qt's layout.`**  
 PyQt started by making a tool that converts Qt, the Cross Platform GUI Framework of C++, into a Python module at Riverbank Computing in the UK.  
 Currently, `PyQt4` version and `PyQt5` version are mainly used.
 
-### _Qt designer_
-***
+## Qt designer
+
+Reference: https://wikidocs.net/35479 
+
 Qt Designer is an **`editor`** that allows you to easily edit the program layout when programming GUI using PyQt.  
 There are many ways to install Qt Designer, but we will look at the easiest way to use **`Anaconda`**.
 
@@ -49,8 +51,10 @@ IMG
 
 (4) _Property Editor_: Property Editor is a screen to control the properties of widgets. Also include size/font/background/title etc of widgets.
 
-### _Saving the UI and connecting it to the Python code?_
-***
+## Saving the UI and connecting it to the Python code?
+
+Reference: https://wikidocs.net/5226
+
 If we have created UIs by placing widgets, we should know how to **`save this UI and connect it with Python code.`**
 
 1. **Saving the UI**

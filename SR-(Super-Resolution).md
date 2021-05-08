@@ -31,7 +31,7 @@ Increasing a parameter by stacking more layers or increasing the number of filte
 In General CNN Architecture, it is effective to `increase the number of channels` rather than the number of layers.  
 But Increasing the number of channels makes training unstable.  
 To prevent this, the `Residual scaling factor is set to 0.1` in the Residual Block of Architecture.  
-In each residual block, the `constant scaling layers are placed after the last convolution layer`s.
+In each residual block, the `constant scaling layers are placed after the last convolution layers`.
  
 ## Practical Use 
 

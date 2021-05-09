@@ -7,5 +7,5 @@ ERS
 
 Reference
 ---
-1. [Mediapipe(Hands)](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Mediapipe-(Hands))
-2. [SR(Super Resolution)](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/SR-(Super-Resolution))
+1. [Mediapipe (Hands)](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Mediapipe-(Hands))
+2. [SR (Super Resolution)](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/SR-(Super-Resolution))

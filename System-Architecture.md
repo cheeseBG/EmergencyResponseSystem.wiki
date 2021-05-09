@@ -7,4 +7,4 @@ Diagram
 --------
 Class Diagram
 
-IMG 
+![diagram](https://user-images.githubusercontent.com/51084152/117578725-a763a400-b12a-11eb-8b6b-34cea3b4877a.jpg)

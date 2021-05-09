@@ -1,7 +1,7 @@
 System Architecture
 --------
 
-![archit](https://user-images.githubusercontent.com/51084152/117573385-7aa39280-b112-11eb-91f8-baec7725a5aa.png)
+![archit](https://user-images.githubusercontent.com/51084152/117573428-b5a5c600-b112-11eb-9aab-a013837832a4.jpg)
 
 Diagram
 --------

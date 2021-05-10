@@ -15,7 +15,7 @@ After the palm detection over the whole image our subsequent hand landmark model
 
 To obtain ground truth data, we have manually annotated ~30K real-world images with 21 3D coordinates, as shown below (we take Z-value from image depth map, if it exists per corresponding coordinate). To better cover the possible hand poses and provide additional supervision on the nature of hand geometry, we also render a high-quality synthetic hand model over various backgrounds and map it to the corresponding 3D coordinates.
 
-이미지 추가
+<img src="https://user-images.githubusercontent.com/22993697/117603403-ebd45b80-b18d-11eb-86db-4bfd5daf0a12.png" width="50%" height="50%">
 
 ## Python Solution API
 
@@ -89,7 +89,10 @@ To obtain ground truth data, we have manually annotated ~30K real-world images w
 
 ## Our Hand Sign Algorithm
 
-1. Bent or Straight / threshold
-2. Right of Left
+1. Bent or Straight
 
-이미지 추가
+<img src="https://user-images.githubusercontent.com/22993697/117603899-1c68c500-b18f-11eb-9ac5-932d099154b7.png" width="40%" height="40%">
+
+2. Right or Left Hands
+
+<img src="https://user-images.githubusercontent.com/22993697/117603944-2ee2fe80-b18f-11eb-9e97-7108990afb1b.png" width="20%" height="20%">

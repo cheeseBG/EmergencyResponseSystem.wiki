@@ -34,11 +34,15 @@ Through growth, it is expected to grow to 277 dollars in '25
 Strength : 
 1. Real-time application and output of Super-resolution imaging technology in UI
 2. RC car, camera control using the hand sign
+
 Weakness : 
 1. Lack of data that has been tested for technology
+2. There are few types of devices controlled until now.
+
 Opportunity:
 1. As a trend related to crime prevention ICT, active cooperation and continuous development in policy and technology are in progress.
 2. Domestic and nationwide crime prediction system in progress
+
 Threat : 
 1. Hand sign and Super-resolution imaging of the National Police Agency itself
 Deprivation of business opportunities when developing a technology application model
@@ -46,13 +50,16 @@ Deprivation of business opportunities when developing a technology application m
 ## Marketing Plan
 
 S*O strategy : 
-1. Presenting our model to the crime prediction system, rapid introduction, and test
+1. Presenting our model to the Basic risk detection system, rapid introduction, and test
+
 S*T strategy : 
 1. Patent application
 2. Continuous technology enhancement
+
 W*O strategy : 
 1. Technology test in various external environments
 2. Test in a tablet environment
+
 W*T strategy : 
 1. Establish a new business model-Take a picture with a mobile phone and apply Super-resolution imaging technology right away, or allow existing photos to be saved by applying Super-resolution imaging technology.
 2. Applied to safety work in other industries

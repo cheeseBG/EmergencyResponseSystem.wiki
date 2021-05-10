@@ -15,6 +15,7 @@ It also provides the ability to check how many situations have been resolved onc
 
 ## Untact UI market
 Since the early 2010s, a so-called NUI without a mouse and keyboard has been developed. Currently, in many areas, such as facial recognition authentication system, thermal image temperature check, and ok google, the non-contact interface has already been commercialized by our side. Hand sign is one of them, and it is expected to continue to develop and expand the market in the future.
+
 The trends related to crime prevention ICT in 2022 are reported as follows.
 (Market) The markets related to crime prevention are largely the video security market, IoT security, intelligent CCTV, and AI.
 Appears in the infrastructure social safety system market, etc., and the growth potential and market size are gradually increasing.

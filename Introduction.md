@@ -30,7 +30,7 @@ Through growth, it is expected to grow to 277 dollars in '25
 * Hospital staff preparing for emergencies
 * Firefighters to cope with an emergency situation
 
-## Swot Analysis
+## SWOT Analysis
 Strength : 
 1. Real-time application and output of Super-resolution imaging technology in UI
 2. RC car, camera control using the hand sign

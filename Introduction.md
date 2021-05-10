@@ -14,7 +14,15 @@ It is possible to redisplay the captured photos in high resolution through the S
 It also provides the ability to check how many situations have been resolved once the situation has been resolved.
 
 ## Untact UI market
-
+Since the early 2010s, a so-called NUI without a mouse and keyboard has been developed. Currently, in many areas, such as facial recognition authentication system, thermal image temperature check, and ok google, the non-contact interface has already been commercialized by our side. Hand sign is one of them, and it is expected to continue to develop and expand the market in the future.
+The trends related to crime prevention ICT in 2022 are reported as follows.
+(Market) The markets related to crime prevention are largely the video security market, IoT security, intelligent CCTV, and AI.
+Appears in the infrastructure social safety system market, etc., and the growth potential and market size are gradually increasing.
+-(Physical Security Market) The global market grew by an annual average of 4.0% from $142.6 billion in '18.
+It is expected to reach USD 187.7 billion in '25, and $3.1 billion in Korea in '18.
+Expected to grow to USD 3.7 billion in '25 in scale
+-(Intelligent CCTV device) The global market size was 7.0% per year from 17.3 billion dollars in '18
+Through growth, it is expected to grow to 277 dollars in '25
 ## Target Customer
 
 * Police arresting criminal activity

@@ -14,11 +14,11 @@ This architecture improved performance by removing unnecessary parts from the pr
 2. During model training, we train a model on a different scale from a pretrained model to utilize the information for each scale (X2, X3, X4).
 > When training for x3 scale and x4 scale in the model, if you initialize and train with the parameters of the network pretrained for x2 scale, the following results will be obtained. You can see that the blue line (pretrained x2) converges faster than the green line (random initialization).
  
-IMG
+<img src="https://user-images.githubusercontent.com/22993697/117600997-128f9380-b188-11eb-928d-cf51355d83bf.png" width="40%" height="40%">
 
 **_Proposed Methods_**:
  
-IMG
+<img src="https://user-images.githubusercontent.com/22993697/117601002-14f1ed80-b188-11eb-9b08-70ce14461ecd.png" width="40%" height="40%">
 
 `Removed Batch Normalization from SRResnet`, which used Residual Block.  
 Batch normalization hurts fluidity because it normalizes features.  
@@ -32,7 +32,9 @@ In General CNN Architecture, it is effective to `increase the number of channels
 But Increasing the number of channels makes training unstable.  
 To prevent this, the `Residual scaling factor is set to 0.1` in the Residual Block of Architecture.  
 In each residual block, the `constant scaling layers are placed after the last convolution layers`.
- 
+
+<img src="https://user-images.githubusercontent.com/22993697/117601005-16bbb100-b188-11eb-9c0a-b6bb080cbb0f.png" width="40%" height="40%">
+
 ## Practical Use 
 
 **Code**
@@ -64,10 +66,10 @@ In each residual block, the `constant scaling layers are placed after the last c
 
 **Result**
 
-IMG
+<img src="https://user-images.githubusercontent.com/22993697/117601008-18857480-b188-11eb-9a42-4cb03ff6ada6.jpg" width="40%" height="40%">
 
 [Input Image] 
 
-IMG
+<img src="https://user-images.githubusercontent.com/22993697/117601009-1a4f3800-b188-11eb-875e-7ce9c973a81f.jpg" width="40%" height="40%">
  
 [Upscaled Image]

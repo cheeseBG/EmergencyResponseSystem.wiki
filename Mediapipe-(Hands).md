@@ -89,10 +89,14 @@ To obtain ground truth data, we have manually annotated ~30K real-world images w
 
 ## Our Hand Sign Algorithm
 
-1. Bent or Straight
+1. Each finger is distinguished by calculating whether it is `bent or straight.`
+
+2. It tracks the position of the point under the palm to distinguish whether it is a `right or left hand.`
+
+3. When using the left hand, `the pre-mapped command` is executed according to the number of bent fingers.
 
 <img src="https://user-images.githubusercontent.com/22993697/117603899-1c68c500-b18f-11eb-9ac5-932d099154b7.png" width="50%" height="50%">
 
-2. Right or Left Hands
+### Mapping Dictinoary
 
 <img src="https://user-images.githubusercontent.com/22993697/117603944-2ee2fe80-b18f-11eb-9e97-7108990afb1b.png" width="40%" height="40%">

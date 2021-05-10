@@ -6,7 +6,7 @@ ERS
 4. [Ground Unit](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Ground-Unit)
 5. [Getting Start](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Getting-Started)
 
-Reference
+Appendix
 ---
 1. [Mediapipe (Hands)](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Mediapipe-(Hands))
 2. [SR (Super Resolution)](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/SR-(Super-Resolution))

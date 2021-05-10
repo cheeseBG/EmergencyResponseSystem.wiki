@@ -97,6 +97,6 @@ To obtain ground truth data, we have manually annotated ~30K real-world images w
 
 <img src="https://user-images.githubusercontent.com/22993697/117603899-1c68c500-b18f-11eb-9ac5-932d099154b7.png" width="50%" height="50%">
 
-### Mapping Dictinoary
+### Mapping Result
 
 <img src="https://user-images.githubusercontent.com/22993697/117603944-2ee2fe80-b18f-11eb-9e97-7108990afb1b.png" width="40%" height="40%">

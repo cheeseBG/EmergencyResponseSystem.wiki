@@ -12,7 +12,8 @@ Even when dispatching, the user can secure the robot's field of view in real tim
 When you get to the scene to some extent, you can capture scenes that require a little closer look to determine the situation.
 It is possible to redisplay the captured photos in high resolution through the SR (Super Resolution) solution so that photos captured in lower resolution can be viewed more clearly.
 It also provides the ability to check how many situations have been resolved once the situation has been resolved.
-
+## Marketing Goal
+Discovering Business Opportunities
 ## Market
 Since the early 2010s, a so-called NUI without a mouse and keyboard has been developed. Currently, in many areas, such as facial recognition authentication system, thermal image temperature check, and ok google, the non-contact interface has already been commercialized by our side. Hand sign is one of them, and it is expected to continue to develop and expand the market in the future.
 

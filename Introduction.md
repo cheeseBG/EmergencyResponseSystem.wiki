@@ -12,3 +12,15 @@ Even when dispatching, the user can secure the robot's field of view in real tim
 When you get to the scene to some extent, you can capture scenes that require a little closer look to determine the situation.
 It is possible to redisplay the captured photos in high resolution through the SR (Super Resolution) solution so that photos captured in lower resolution can be viewed more clearly.
 It also provides the ability to check how many situations have been resolved once the situation has been resolved.
+
+Demo 
+--------
+1. Situation detection with CCTV
+
+2. Real-time visibility of unmanned robots
+
+3. Capturing situations you need to look closely at
+
+4. SR function to show captured photos in high resolution
+
+5. Check how many situations have been resolved

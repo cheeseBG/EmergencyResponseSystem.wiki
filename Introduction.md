@@ -13,7 +13,7 @@ When you get to the scene to some extent, you can capture scenes that require a 
 It is possible to redisplay the captured photos in high resolution through the SR (Super Resolution) solution so that photos captured in lower resolution can be viewed more clearly.
 It also provides the ability to check how many situations have been resolved once the situation has been resolved.
 
-Demo https://youtu.be/iYlG72C8V3k?t=95
+[Demo](https://youtu.be/iYlG72C8V3k?t=95)
 --------
 1. Situation detection with CCTV
 

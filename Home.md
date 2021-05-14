@@ -1,5 +1,5 @@
 Emergency Response System
-
+=========================
 ![3](https://user-images.githubusercontent.com/44000261/118220780-63b8c380-b4b7-11eb-95d6-aafcdbb1b23f.png)
 
 overview
@@ -12,7 +12,7 @@ and leaves evidence with CCTV and unit camera.
 
 ### Graduation Project :  [presentation video - CLICK](https://www.youtube.com/watch?v=iYlG72C8V3k)
 
-***
+--------
 Demo 
 --------
 1. Situation detection with CCTV

@@ -11,15 +11,3 @@ Our response manual dispatches the helper unit to the site in case of an emergen
 and leaves evidence with CCTV and unit camera.
 
 ### Graduation Project :  [presentation video - CLICK](https://www.youtube.com/watch?v=iYlG72C8V3k)
-
-Demo 
---------
-1. Situation detection with CCTV
-
-2. Real-time visibility of unmanned robots
-
-3. Capturing situations you need to look closely at
-
-4. SR function to show captured photos in high resolution
-
-5. Check how many situations have been resolved

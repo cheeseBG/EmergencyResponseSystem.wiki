@@ -1,4 +1,4 @@
-## Marketing Goal
+## Goal
 Discovering Business Opportunities
 ## Market
 Since the early 2010s, a so-called NUI without a mouse and keyboard has been developed. Currently, in many areas, such as facial recognition authentication system, thermal image temperature check, and ok google, the non-contact interface has already been commercialized by our side. Hand sign is one of them, and it is expected to continue to develop and expand the market in the future.

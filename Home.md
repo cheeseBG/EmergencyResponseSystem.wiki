@@ -12,7 +12,6 @@ and leaves evidence with CCTV and unit camera.
 
 ### Graduation Project :  [presentation video - CLICK](https://www.youtube.com/watch?v=iYlG72C8V3k)
 
---------
 Demo 
 --------
 1. Situation detection with CCTV

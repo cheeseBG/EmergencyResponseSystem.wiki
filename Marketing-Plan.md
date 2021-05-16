@@ -34,6 +34,14 @@ Threat :
 1. Hand sign and Super-resolution imaging of the National Police Agency itself
 Deprivation of business opportunities when developing a technology application model
 
+Future value : 
+1. Program use has been tested only for PC and rc cars so far, but it can be applied to various units such as more portable devices such as tablets and mobile phones, and drones.
+
+2. In the fire-related accident site, if only the tablet, unit, and Wi-Fi are connected from outside to determine the internal situation, the unit can be sent by hand sign on behalf of a person.
+
+3. The patrol near the cctv, the waiting RC car is sometimes faster than the police car.
+You can go to the field to secure evidence and chase the fleeing person.
+
 ## Marketing Plan
 
 S*O strategy : 

@@ -20,7 +20,7 @@ Through growth, it is expected to grow to 277 dollars in '25
 ## SWOT Analysis
 Strength : 
 1. Real-time application and output of Super-resolution imaging technology in UI
-2. RC car, camera control using the hand sign
+2. RC car and camera control using hand sign, there is no problem in using the system without display size and hardware UI(mouse..).
 
 Weakness : 
 1. Lack of data that has been tested for technology

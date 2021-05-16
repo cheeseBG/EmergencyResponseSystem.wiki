@@ -7,7 +7,9 @@ overview
 --------
 This system is an emergency response system.
 
-Our response manual dispatches the helper unit to the site in case of an emergency situation and leaves evidence with CCTV and unit camera.
+Our response manual dispatches the helper unit to the site in case of an emergency situation 
+
+and leaves evidence with CCTV and unit camera.
 
 The unit is controlled by hand sign, and the photo is cleared by super resolution processing.
 

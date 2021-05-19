@@ -17,10 +17,13 @@ Through growth, it is expected to grow to 277 dollars in '25
 * Firefighters to cope with an emergency situation
 
 ## SWOT Analysis
-#Strength : 
-![image](https://user-images.githubusercontent.com/44000261/118773318-ad424d80-b8bf-11eb-8dd5-abdad1870de0.png) 1. Unit control with hand sign
+Strength : 
+
+![image](https://user-images.githubusercontent.com/44000261/118773318-ad424d80-b8bf-11eb-8dd5-abdad1870de0.png) 
+1. Unit control with hand sign
 2. Two-hand control function
-![image](https://user-images.githubusercontent.com/44000261/118773778-175af280-b8c0-11eb-922a-bc8b1fbc3069.png) 3. Super-resolution image processing
+![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png)
+3. Super-resolution image processing
 
 
 

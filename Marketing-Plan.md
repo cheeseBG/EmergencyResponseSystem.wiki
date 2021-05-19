@@ -19,8 +19,11 @@ Through growth, it is expected to grow to 277 dollars in '25
 ## SWOT Analysis
 Strength : 
 
-![image](https://user-images.githubusercontent.com/44000261/118773318-ad424d80-b8bf-11eb-8dd5-abdad1870de0.png) 1. Unit control with hand sign / 2. Two-hand control function
-![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png) 3. Super-resolution image processing
+![image](https://user-images.githubusercontent.com/44000261/118773318-ad424d80-b8bf-11eb-8dd5-abdad1870de0.png) 
+1. Unit control with hand sign    
+2. Two-hand control function
+![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png)    
+3. Super-resolution image processing
 
 Weakness : 
 
@@ -29,7 +32,7 @@ Weakness :
 2. The program has only the PC version.
 3. What you haven't tested in various environments
 
-opportunity : 
+Opportunity : 
 
 ![image](https://user-images.githubusercontent.com/44000261/118779486-0d3bf280-b8c6-11eb-88ee-e7f73e2e0873.png)
 
@@ -43,7 +46,7 @@ Video Surveillance Market by System Type (Analog Surveillance, IP Surveillance, 
 
 4. Major countries are preparing for the era of metaverse.
 
-threat : 
+# Threat : 
 
 1. The National Police Agency owns and uses its own security detection system and data.
 

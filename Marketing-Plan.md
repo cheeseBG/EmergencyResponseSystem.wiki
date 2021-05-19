@@ -23,7 +23,7 @@ Through growth, it is expected to grow to 277 dollars in '25
 1. Unit control with hand sign    
 2. Two-hand control function
 
-![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png) 
+![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png)     
 3. Super-resolution image processing
 
 ### Weakness : 

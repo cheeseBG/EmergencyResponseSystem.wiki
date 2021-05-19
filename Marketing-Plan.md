@@ -23,10 +23,6 @@ Strength :
 ![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png) 3. Super-resolution image processing
 Weakness : 
 
-![image](https://user-images.githubusercontent.com/44000261/118774881-44f46b80-b8c1-11eb-9557-f7396b3b025e.png) 1. Only one type of unit applied the program is RC Car      2. The program has only the PC version.
-![image](https://user-images.githubusercontent.com/44000261/118775017-70775600-b8c1-11eb-8c64-e5d52481e48c.png) 3. What you haven't tested in various environments
-Weakness : 
-
 ![image](https://user-images.githubusercontent.com/44000261/118774881-44f46b80-b8c1-11eb-9557-f7396b3b025e.png) 
 1. Only one type of unit applied the program is RC Car      2. The program has only the PC version.
 3. What you haven't tested in various environments

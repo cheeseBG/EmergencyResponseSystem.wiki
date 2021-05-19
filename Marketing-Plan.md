@@ -21,6 +21,7 @@ Strength :
 
 ![image](https://user-images.githubusercontent.com/44000261/118773318-ad424d80-b8bf-11eb-8dd5-abdad1870de0.png) 1. Unit control with hand sign.    2. Two-hand control function
 ![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png) 3. Super-resolution image processing
+
 Weakness : 
 
 ![image](https://user-images.githubusercontent.com/44000261/118774881-44f46b80-b8c1-11eb-9557-f7396b3b025e.png) 

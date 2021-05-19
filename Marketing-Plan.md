@@ -29,8 +29,8 @@ Through growth, it is expected to grow to 277 dollars in '25
 ### Weakness : 
 
 ![image](https://user-images.githubusercontent.com/44000261/118774881-44f46b80-b8c1-11eb-9557-f7396b3b025e.png) 
-1. Only one type of unit applied the program is RC Car 
-2. The program has only the PC version.
+1. Only one type of unit - RC Car 
+2. Only one type of we's program - PC
 3. What you haven't tested in various environments
 
 ### Opportunity : 

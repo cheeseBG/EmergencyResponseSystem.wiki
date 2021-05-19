@@ -12,9 +12,9 @@ Expected to grow to USD 3.7 billion in '25 in scale
 -(Intelligent CCTV device) The global market size was 7.0% per year from 17.3 billion dollars in '18
 Through growth, it is expected to grow to 277 dollars in '25
 ## Target Customer
-* Police arresting criminal activity
-* Hospital staff preparing for emergencies
-* Firefighters to cope with an emergency situation
+* Police 
+* Hospital staff 
+* Firefighters
 
 ## SWOT Analysis
 Strength : 
@@ -43,6 +43,9 @@ Video Surveillance Market by System Type (Analog Surveillance, IP Surveillance, 
 
 4. Major countries are preparing for the era of metaverse.
 
+threat : 
+
+1. The National Police Agency owns and uses its own security detection system and data.
 
 Future value : 
 1. Program use has been tested only for PC and rc cars so far, but it can be applied to various units such as more portable devices such as tablets and mobile phones, and drones.

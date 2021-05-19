@@ -51,14 +51,6 @@ source : Video Surveillance Market by System Type (Analog Surveillance, IP Surve
 
 1. The National Police Agency owns and uses its own security detection system and data.
 
-###Future value : 
-1. Program use has been tested only for PC and rc cars so far, but it can be applied to various units such as more portable devices such as tablets and mobile phones, and drones.
-
-2. In the fire-related accident site, if only the tablet, unit, and Wi-Fi are connected from outside to determine the internal situation, the unit can be sent by hand sign on behalf of a person.
-
-3. The patrol near the cctv, the waiting RC car is sometimes faster than the police car.
-You can go to the field to secure evidence and chase the fleeing person.
-
 ## Marketing Plan
 
 S*O strategy : 
@@ -75,3 +67,9 @@ W*O strategy :
 W*T strategy : 
 1. Establish a new business model-Take a picture with a mobile phone and apply Super-resolution imaging technology right away, or allow existing photos to be saved by applying Super-resolution imaging technology.
 2. Applied to safety work in other industries
+
+### Future value : 
+- Program can be applied to various units such as more portable devices such as tablets and mobile phones, and drones.
+
+## difference
+![image](https://user-images.githubusercontent.com/44000261/118791465-b3412a00-b8d1-11eb-908b-71073262d86d.png)

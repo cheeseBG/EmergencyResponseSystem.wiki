@@ -39,7 +39,7 @@ Video Surveillance Market by System Type (Analog Surveillance, IP Surveillance, 
 
 2. Security solutions using CCTV are actively cooperating and developing in terms of policies and technologies.
 
-3.Changes in display and UI due to the resumption of the AR/VR market.
+3. Changes in display and UI due to the resumption of the AR/VR market.
 
 4. Major countries are preparing for the era of metaverse.
 

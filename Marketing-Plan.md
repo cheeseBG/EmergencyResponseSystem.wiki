@@ -12,13 +12,19 @@ Expected to grow to USD 3.7 billion in '25 in scale
 -(Intelligent CCTV device) The global market size was 7.0% per year from 17.3 billion dollars in '18
 Through growth, it is expected to grow to 277 dollars in '25
 ## Target Customer
-
 * Police arresting criminal activity
 * Hospital staff preparing for emergencies
 * Firefighters to cope with an emergency situation
 
 ## SWOT Analysis
-![image](https://user-images.githubusercontent.com/44000261/118773069-648a9480-b8bf-11eb-961c-310ff0d75b53.png)
+#Strength : 
+![image](https://user-images.githubusercontent.com/44000261/118773318-ad424d80-b8bf-11eb-8dd5-abdad1870de0.png) 1. Unit control with hand sign
+2. Two-hand control function
+![image](https://user-images.githubusercontent.com/44000261/118773778-175af280-b8c0-11eb-922a-bc8b1fbc3069.png) 3. Super-resolution image processing
+
+
+
+
 
 Future value : 
 1. Program use has been tested only for PC and rc cars so far, but it can be applied to various units such as more portable devices such as tablets and mobile phones, and drones.

@@ -18,6 +18,7 @@ Through growth, it is expected to grow to 277 dollars in '25
 * Firefighters to cope with an emergency situation
 
 ## SWOT Analysis
+![image](https://user-images.githubusercontent.com/44000261/118747744-8707b800-b895-11eb-9f2e-71f296314212.png)
 Strength : 
 1. Real-time application and output of Super-resolution imaging technology in UI
 2. RC car and camera control using hand sign, there is no problem in using the system without display size and hardware UI(mouse..).

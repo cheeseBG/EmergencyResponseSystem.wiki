@@ -32,6 +32,7 @@ Weakness :
 opportunity : 
 
 ![image](https://user-images.githubusercontent.com/44000261/118779486-0d3bf280-b8c6-11eb-88ee-e7f73e2e0873.png)
+
 Video Surveillance Market by System Type (Analog Surveillance, IP Surveillance, and Hybrid Surveillance), Component (Hardware, Software, and Services), Application (Commercial, Military & Defense, Infrastructure, Residential, and Others), Enterprise Size (Small Enterprise, Medium Enterprise, and Large Enterprise) and Customer Type (B2B and B2C): Global Opportunity Analysis and Industry Forecast, 2020–2027
 
 1. The global CCTV security market is growing, and video and photo processing are becoming more important.

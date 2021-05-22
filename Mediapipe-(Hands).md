@@ -101,3 +101,28 @@ To obtain ground truth data, we have manually annotated ~30K real-world images w
 ### Mapping Result
 
 <img src="https://user-images.githubusercontent.com/22993697/117603944-2ee2fe80-b18f-11eb-9e97-7108990afb1b.png" width="40%" height="40%">
+
+### API Documentation
+    import lib.handsign.gesture
+
+#### handedness(Float right_wrist_x_coordinates,Float left_wrist_x_coordinates)
+* Parameter : 'x' coordinates of both wrist
+* Return : String 'left' or 'right'
+
+#### get_degree(List vector_1, List vector_2)
+* Parameter : vector_1 & vector_2(calculated by three coordinates containing one finger)
+* Return : Float degree
+
+#### bent_or_straight(Float degree, Int thumb_check)
+* Parameter : degree of finger, thumb_check(thumb = 1, none thumb = 0)
+* Return : Int 1(bent) or 0(straight)
+
+#### define_gesture(List hand_coordinates_list):
+* Parameter : List of 21 hand coordinates(x, y)
+* Return : List hand_state_info(Consist with five bent_or_straight info elements. It is listed in order from thumb to pinky. e.g., [1,1,1,1,1] means that all fingers are straight.)
+
+#### find_gesture(List hand_state_info, String handedness):
+* Parameter : hand_state_info & handedness(both are described above)
+* Return : String (Commands specified 'Mapping result' table)
+
+

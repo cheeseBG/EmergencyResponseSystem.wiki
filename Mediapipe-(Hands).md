@@ -119,7 +119,8 @@ To obtain ground truth data, we have manually annotated ~30K real-world images w
 
 #### define_gesture(List hand_coordinates_list):
 * Parameter : List of 21 hand coordinates(x, y)
-* Return : List hand_state_info(Consist with five bent_or_straight info elements. It is listed in order from thumb to pinky. e.g., [1,1,1,1,1] means that all fingers are straight.)
+* Return : List hand_state_info(Consist with five bent_or_straight info elements. It is listed in order from thumb to pinky.) <br>
+  (e.g., [1,1,1,1,1] means that all fingers are straight.)
 
 #### find_gesture(List hand_state_info, String handedness):
 * Parameter : hand_state_info & handedness(both are described above)

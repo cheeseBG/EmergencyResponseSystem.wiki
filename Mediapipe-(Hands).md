@@ -95,7 +95,8 @@ To obtain ground truth data, we have manually annotated ~30K real-world images w
 
 3. When using the left hand, `the pre-mapped command` is executed according to the number of bent fingers.
 
-<img src="https://user-images.githubusercontent.com/22993697/117603899-1c68c500-b18f-11eb-9ac5-932d099154b7.png" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/51084152/119227755-7338ac00-bb4a-11eb-8880-51ae8b2dbdd7.png" width="50%" height="50%">
+
 
 ### Mapping Result
 

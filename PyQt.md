@@ -19,11 +19,11 @@ There are many ways to install Qt Designer, but we will look at the easiest way 
 
 `Enter ‘designer’`
 
-![Fig1](https://user-images.githubusercontent.com/22993697/117600632-43bb9400-b187-11eb-8333-77bb65741777.png)
+<img src="https://user-images.githubusercontent.com/22993697/117600632-43bb9400-b187-11eb-8333-77bb65741777.png" width="60%" height="50%">
 
 `Qt Designer works!`
- 
-![Fig2](https://user-images.githubusercontent.com/22993697/117600748-841b1200-b187-11eb-86dd-c86ff57def48.png)
+
+<img src="https://user-images.githubusercontent.com/22993697/117600748-841b1200-b187-11eb-86dd-c86ff57def48.png" width="60%" height="50%">
 
 2. **Mac**
 
@@ -35,11 +35,11 @@ There are many ways to install Qt Designer, but we will look at the easiest way 
 
 `Choose ‘Show Original’`
 
-<img src="https://user-images.githubusercontent.com/22993697/117600754-87160280-b187-11eb-9e22-24f576be244b.png" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/22993697/117600754-87160280-b187-11eb-9e22-24f576be244b.png" width="60%" height="50%">
 
 `Qt Designer works!`
 
-<img src="https://user-images.githubusercontent.com/22993697/117600762-8a10f300-b187-11eb-9f35-5addf8ec25a3.png" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/22993697/117600762-8a10f300-b187-11eb-9f35-5addf8ec25a3.png" width="60%" height="50%">
 
 3. **Simple Feature Explanation**
 
@@ -72,10 +72,10 @@ Converting UI files to Python code is more convenient to revise.
 
 `Select the uic directory in the C:\Anaconda3\Lib\site-packages\PyQt5 directory, hold down the Shift key and right-click. Select 'Open command window here'.`
  
-![Fig5](https://user-images.githubusercontent.com/22993697/117600779-909f6a80-b187-11eb-8c40-2319555dce86.png)
+<img src="https://user-images.githubusercontent.com/22993697/117600779-909f6a80-b187-11eb-8c40-2319555dce86.png" width="60%" height="50%">
 
 `Enter ‘python -m PyQt5.uic.pyuic -x [your ui name].ui -o [your python name].py’`
 
-![Fig6](https://user-images.githubusercontent.com/22993697/117600992-0c99b280-b188-11eb-8ae0-30d3a1eed550.png)
+<img src="https://user-images.githubusercontent.com/22993697/117600992-0c99b280-b188-11eb-8ae0-30d3a1eed550.png" width="60%" height="50%">
 
 `If conversion is performed normally without error, [your python name].py file is created in C:\Anaconda3\Lib\site-packages\PyQt5\uic directory. You can use ui file as a python code with simply import ui file.`

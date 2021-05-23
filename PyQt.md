@@ -6,7 +6,7 @@ Currently, `PyQt4` version and `PyQt5` version are mainly used.
 
 ## Qt designer
 
-Reference: https://wikidocs.net/35479 
+Appendix: https://wikidocs.net/35479 
 
 Qt Designer is an **`editor`** that allows you to easily edit the program layout when programming GUI using PyQt.  
 There are many ways to install Qt Designer, but we will look at the easiest way to use **`Anaconda`**.
@@ -53,7 +53,7 @@ There are many ways to install Qt Designer, but we will look at the easiest way 
 
 ## Saving the UI and connecting it to the Python code?
 
-Reference: https://wikidocs.net/5226
+Appendix: https://wikidocs.net/5226
 
 If we have created UIs by placing widgets, we should know how to **`save this UI and connect it with Python code.`**
 

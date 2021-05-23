@@ -1,4 +1,4 @@
-Reference: https://google.github.io/mediapipe/solutions/hands.html
+Appendix: https://google.github.io/mediapipe/solutions/hands.html
 
 Mediapipe Hands
 --------
@@ -15,8 +15,9 @@ After the palm detection over the whole image our subsequent hand landmark model
 
 To obtain ground truth data, we have manually annotated ~30K real-world images with 21 3D coordinates, as shown below (we take Z-value from image depth map, if it exists per corresponding coordinate). To better cover the possible hand poses and provide additional supervision on the nature of hand geometry, we also render a high-quality synthetic hand model over various backgrounds and map it to the corresponding 3D coordinates.
 
-<img src="https://user-images.githubusercontent.com/22993697/117603403-ebd45b80-b18d-11eb-86db-4bfd5daf0a12.png" width="50%" height="50%">
-
+<div align="center">
+ <img src="https://user-images.githubusercontent.com/22993697/117603403-ebd45b80-b18d-11eb-86db-4bfd5daf0a12.png" width="70%" height="40%">
+</div>
 ## Python Solution API
 
     import cv2
@@ -97,8 +98,7 @@ To obtain ground truth data, we have manually annotated ~30K real-world images w
 
 <img src="https://user-images.githubusercontent.com/51084152/119227755-7338ac00-bb4a-11eb-8880-51ae8b2dbdd7.png" width="50%" height="50%">
 
-
-### Mapping Result
+### Mapped Command
 
 <img src="https://user-images.githubusercontent.com/22993697/117603944-2ee2fe80-b18f-11eb-9e97-7108990afb1b.png" width="40%" height="40%">
 

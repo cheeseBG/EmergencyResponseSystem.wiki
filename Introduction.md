@@ -19,7 +19,13 @@ Demo
 
 <img src="https://user-images.githubusercontent.com/44594201/119314654-f32c5680-bcaf-11eb-849c-673f1d1586b5.png" width=50% height=50%>
 
-2. Real-time visibility of unmanned robots
+
+
+2. Site confirmation by dispatching unmanned robots using hand sign
+
+<img src="https://user-images.githubusercontent.com/44594201/119315875-4357e880-bcb1-11eb-90fd-c3c6863f6116.png" width=50% height=50%>
+
+
 
 3. Capturing situations you need to look closely at
 

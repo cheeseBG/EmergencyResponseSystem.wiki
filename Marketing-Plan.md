@@ -78,7 +78,7 @@ We do cctv security monitoring, unit dispatch, photo capture, and image processi
 The difference is that image processing and portability are possible.
 
 Situations that can be utilized because portability is possible are: 1. Protect personnel by first searching with a unit in a dangerous field of firefighting work.
-2. In this way, the unit's video and photo data can be used as a realistic training db.
+2. In this way, the unit's video and photo data can be used as a realistic training DB.
 
 The use in the entertainment sector is to give consumers a lively experience of hand sign.
 

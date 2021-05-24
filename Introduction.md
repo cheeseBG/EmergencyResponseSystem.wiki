@@ -31,7 +31,7 @@ Demo
 
 3. Capturing situations you need to look closely at
 
-<img src="https://user-images.githubusercontent.com/44594201/119316889-777fd900-bcb2-11eb-8451-3d332183d119.png" width=50% height=50%></img>
+<img src="https://user-images.githubusercontent.com/44594201/119316889-777fd900-bcb2-11eb-8451-3d332183d119.png" width=70% height=50%></img>
 <br></br>
 <br></br>
 <br></br>

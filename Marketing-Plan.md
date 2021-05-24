@@ -1,9 +1,9 @@
 ## Goal
 Discovering Business Opportunities
 ## Market
-Since the early 2010s, a so-called NUI without a mouse and keyboard has been developed. Currently, in many areas, such as facial recognition authentication system, thermal image temperature check, and ok google, the non-contact interface has already been commercialized by our side. Hand sign is one of them, and it is expected to continue to develop and expand the market in the future.
+1. Since the early 2010s, a so-called NUI without a mouse and keyboard has been developed. Currently, in many areas, such as facial recognition authentication system, thermal image temperature check, and ok google, the non-contact interface has already been commercialized by our side. Hand sign is one of them, and it is expected to continue to develop and expand the market in the future.
 
-Video Surveillance Market Outlook - 2027
+2. Video Surveillance Market Outlook - 2027
 The global video surveillance market was valued at $42.94 billion in 2019, and is projected to reach $144.85 billion by 2027, registering a CAGR of 14.6% from 2020 to 2027.
 
 ![캡쳐1](https://user-images.githubusercontent.com/44000261/119319590-9c298000-bcb5-11eb-855a-9dcdebe55d74.PNG)
@@ -72,4 +72,5 @@ source : Video Surveillance Market by System Type (Analog Surveillance, IP Surve
 - Program can be applied to various units such as more portable devices such as tablets and mobile phones, and drones.
 
 ## Difference
+
 ![image](https://user-images.githubusercontent.com/44000261/118791934-2480dd00-b8d2-11eb-890b-8f201cb8fad6.png)

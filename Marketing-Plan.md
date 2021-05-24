@@ -72,5 +72,16 @@ source : Video Surveillance Market by System Type (Analog Surveillance, IP Surve
 - Program can be applied to various units such as more portable devices such as tablets and mobile phones, and drones.
 
 ## Difference
+Existing: In the police service, we have a system of recommending routes for accident prediction, dispatch, and priority patrol in accident-prone areas by monitoring cctv security.
+In the firefighting service, a firefighter puts a camera on his head and enters a dangerous site.
+
+We do cctv security monitoring, unit dispatch, photo capture, and image processing. It is also portable.
+
+The difference is that image processing and portability are possible.
+
+Situations that can be utilized because portability is possible are: 1. Protect personnel by first searching with a unit in a dangerous field of firefighting work.
+2. In this way, the unit's video and photo data can be used as a realistic training db.
+
+The use in the entertainment sector is to give consumers a lively experience of hand sign.
 
 ![image](https://user-images.githubusercontent.com/44000261/118791934-2480dd00-b8d2-11eb-890b-8f201cb8fad6.png)

@@ -18,15 +18,15 @@ Demo
 1. Situation detection with CCTV
 
 <img src="https://user-images.githubusercontent.com/44594201/119314654-f32c5680-bcaf-11eb-849c-673f1d1586b5.png" width=50% height=50%>
-
-
-
+<br></br>
+<br></br>
+<br></br>
 2. Site confirmation by dispatching unmanned robots using hand sign
 
 <img src="https://user-images.githubusercontent.com/44594201/119315875-4357e880-bcb1-11eb-90fd-c3c6863f6116.png" width=50% height=50%>
-
-
-
+<br></br>
+<br></br>
+<br></br>
 3. Capturing situations you need to look closely at
 
 4. SR function to show captured photos in high resolution

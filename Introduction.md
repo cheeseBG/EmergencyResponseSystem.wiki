@@ -44,7 +44,7 @@ Demo
 <br></br>
 **Difference between SR image and ground Unit cam image**
 
-<img src="https://user-images.githubusercontent.com/44594201/119318104-dc87fe80-bcb3-11eb-8f1d-c4b0f1097549.png" width=50% height=50%></img>
+<img src="https://user-images.githubusercontent.com/44594201/119318104-dc87fe80-bcb3-11eb-8f1d-c4b0f1097549.png" width=70% height=50%></img>
 <br></br>
 
 

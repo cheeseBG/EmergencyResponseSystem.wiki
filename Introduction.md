@@ -24,7 +24,7 @@ Demo
 
 2. Site confirmation by dispatching unmanned robots using hand sign
 
-<img src="https://user-images.githubusercontent.com/44594201/119315875-4357e880-bcb1-11eb-90fd-c3c6863f6116.png" width=40% height=40%></img>
+<img src="https://user-images.githubusercontent.com/44594201/119315875-4357e880-bcb1-11eb-90fd-c3c6863f6116.png" width=70% height=40%></img>
 <br></br>
 <br></br>
 <br></br>

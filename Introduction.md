@@ -38,7 +38,7 @@ Demo
 
 4. SR function to show captured photos in high resolution
 
-<img src="https://user-images.githubusercontent.com/44594201/119317519-258b8300-bcb3-11eb-9a48-111ecb419cc2.png" width=50% height=70%></img>
+<img src="https://user-images.githubusercontent.com/44594201/119317519-258b8300-bcb3-11eb-9a48-111ecb419cc2.png" width=70% height=70%></img>
 <br></br>
 <br></br>
 <br></br>

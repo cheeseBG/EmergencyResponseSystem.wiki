@@ -17,7 +17,7 @@ Demo
 --------
 1. Situation detection with CCTV
 
-<img src="https://user-images.githubusercontent.com/44594201/119314654-f32c5680-bcaf-11eb-849c-673f1d1586b5.png" width=30% height=30%></img>
+<img src="https://user-images.githubusercontent.com/44594201/119314654-f32c5680-bcaf-11eb-849c-673f1d1586b5.png" width=60% height=30%></img>
 <br></br>
 <br></br>
 <br></br>

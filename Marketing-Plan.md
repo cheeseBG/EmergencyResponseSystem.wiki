@@ -3,14 +3,14 @@ Discovering Business Opportunities
 ## Market
 Since the early 2010s, a so-called NUI without a mouse and keyboard has been developed. Currently, in many areas, such as facial recognition authentication system, thermal image temperature check, and ok google, the non-contact interface has already been commercialized by our side. Hand sign is one of them, and it is expected to continue to develop and expand the market in the future.
 
-The trends related to crime prevention ICT in 2022 are reported as follows.
-(Market) The markets related to crime prevention are largely the video security market, IoT security, intelligent CCTV, and AI.
-Appears in the infrastructure social safety system market, etc., and the growth potential and market size are gradually increasing.
--(Physical Security Market) The global market grew by an annual average of 4.0% from $142.6 billion in '18.
-It is expected to reach USD 187.7 billion in '25, and $3.1 billion in Korea in '18.
-Expected to grow to USD 3.7 billion in '25 in scale
--(Intelligent CCTV device) The global market size was 7.0% per year from 17.3 billion dollars in '18
-Through growth, it is expected to grow to 277 dollars in '25
+Video Surveillance Market Outlook - 2027
+The global video surveillance market was valued at $42.94 billion in 2019, and is projected to reach $144.85 billion by 2027, registering a CAGR of 14.6% from 2020 to 2027.
+
+![캡쳐1](https://user-images.githubusercontent.com/44000261/119319590-9c298000-bcb5-11eb-855a-9dcdebe55d74.PNG)
+![캡처2](https://user-images.githubusercontent.com/44000261/119319593-9d5aad00-bcb5-11eb-8fad-b9311b8f6453.PNG)
+![캡처3](https://user-images.githubusercontent.com/44000261/119319601-9f247080-bcb5-11eb-95d7-bd7754800f8f.PNG)
+
+source: https://www.alliedmarketresearch.com/Video-Surveillance-market#:~:text=The%20global%20video%20surveillance%20market,14.6%25%20from%202020%20to%202027
 ## Target Customer
 * Police 
 * Hospital staff 

@@ -6,9 +6,9 @@ Discovering Business Opportunities
 2. Video Surveillance Market Outlook - 2027
 The global video surveillance market was valued at $42.94 billion in 2019, and is projected to reach $144.85 billion by 2027, registering a CAGR of 14.6% from 2020 to 2027.
 
-![캡쳐1](https://user-images.githubusercontent.com/44000261/119319590-9c298000-bcb5-11eb-855a-9dcdebe55d74.PNG)
-![캡처2](https://user-images.githubusercontent.com/44000261/119319593-9d5aad00-bcb5-11eb-8fad-b9311b8f6453.PNG)
-![캡처3](https://user-images.githubusercontent.com/44000261/119319601-9f247080-bcb5-11eb-95d7-bd7754800f8f.PNG)
+<img src="https://user-images.githubusercontent.com/44000261/119319590-9c298000-bcb5-11eb-855a-9dcdebe55d74.PNG" width=60% height=30%></img>
+<img src="https://user-images.githubusercontent.com/44000261/119319593-9d5aad00-bcb5-11eb-8fad-b9311b8f6453.PNG" width=60% height=30%></img>
+<img src="https://user-images.githubusercontent.com/44000261/119319601-9f247080-bcb5-11eb-95d7-bd7754800f8f.PNG" width=60% height=30%></img>
 
 source: https://www.alliedmarketresearch.com/Video-Surveillance-market#:~:text=The%20global%20video%20surveillance%20market,14.6%25%20from%202020%20to%202027
 ## Target Customer
@@ -29,9 +29,9 @@ source: https://www.alliedmarketresearch.com/Video-Surveillance-market#:~:text=T
 ### Weakness : 
 
 ![image](https://user-images.githubusercontent.com/44000261/118774881-44f46b80-b8c1-11eb-9557-f7396b3b025e.png) 
-1. Only one type of unit - RC Car 
-2. Only one type of we's program - PC
-3. What you haven't tested in various environments
+1. Only one type of helper unit - RC Car 
+2. Our ERS program is only available on PC
+3. It has not been tested in a variety of circumstances
 
 ### Opportunity : 
 

@@ -1,7 +1,7 @@
 ## Motivation
 
 As IT technology advances, the use of non-contact UI through hologram or image processing is attracting attention.
-As technology that detects dangerous situations by analyzing behavior with AI also emerged, I thought it would be good to create a emergency response system using a non-contact UI by reminding the minority report.
+As technology that detects dangerous situations by analyzing behavior with AI also emerged, we thought it would be good to create a emergency response system using a non-contact UI by reminding the minority report.
 
 ## Introduction
 

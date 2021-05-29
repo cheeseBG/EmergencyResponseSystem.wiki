@@ -3,8 +3,12 @@ ERS
 1. [EmergencyResponseSystem(ERS)](https://github.com/cheeseBG/EmergencyResponseSystem/wiki)
 2. [Introduction](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Introduction)
 3. [System Architecture](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/System-Architecture)
-3. [Marketing Plan](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Marketing-Plan)
-5. [Getting Start](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Getting-Started)
+4. [Marketing Plan](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Marketing-Plan)
+
+Start & API
+---
+1. [Getting Start](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Getting-Started)
+
 
 Appendix
 ---

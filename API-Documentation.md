@@ -1,4 +1,5 @@
-## Our Hand Sign Algorithm
+## Hand Sign
+### Our Hand Sign Algorithm
 
 1. Each finger is distinguished by calculating whether it is `bent or straight.`
 
@@ -7,6 +8,7 @@
 3. When using the left hand, `the pre-mapped command` is executed according to the number of bent fingers.
 
 <img src="https://user-images.githubusercontent.com/51084152/119227755-7338ac00-bb4a-11eb-8880-51ae8b2dbdd7.png" width="50%" height="50%">
+
 
 ### Mapped Command
 

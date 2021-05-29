@@ -8,6 +8,7 @@ ERS
 Start & API
 ---
 1. [Getting Start](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/Getting-Started)
+2. [API Documentation](https://github.com/cheeseBG/EmergencyResponseSystem/wiki/API-Documentation)
 
 
 Appendix

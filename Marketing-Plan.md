@@ -6,11 +6,7 @@ Discovering Business Opportunities
 2. Video Surveillance Market Outlook - 2027
 The global video surveillance market was valued at $42.94 billion in 2019, and is projected to reach $144.85 billion by 2027, registering a CAGR of 14.6% from 2020 to 2027.
 
-<img src="https://user-images.githubusercontent.com/44000261/119319590-9c298000-bcb5-11eb-855a-9dcdebe55d74.PNG" width=60% height=30%></img>
-<img src="https://user-images.githubusercontent.com/44000261/119319593-9d5aad00-bcb5-11eb-8fad-b9311b8f6453.PNG" width=60% height=30%></img>
-<img src="https://user-images.githubusercontent.com/44000261/119319601-9f247080-bcb5-11eb-95d7-bd7754800f8f.PNG" width=60% height=30%></img>
-
-source: https://www.alliedmarketresearch.com/Video-Surveillance-market#:~:text=The%20global%20video%20surveillance%20market,14.6%25%20from%202020%20to%202027
+[reference](https://www.alliedmarketresearch.com/Video-Surveillance-market#:~:text=The%20global%20video%20surveillance%20market,14.6%25%20from%202020%20to%202027)
 ## Target Customer
 * Police 
 * Hospital staff 
@@ -21,7 +17,7 @@ source: https://www.alliedmarketresearch.com/Video-Surveillance-market#:~:text=T
 
 ![image](https://user-images.githubusercontent.com/44000261/118773318-ad424d80-b8bf-11eb-8dd5-abdad1870de0.png) 
 1. Unit control with hand sign    
-2. Two-hand control function
+2. Both-hand control function
 
 ![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png)     
 3. Super-resolution image processing

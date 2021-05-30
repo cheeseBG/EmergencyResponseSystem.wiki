@@ -16,23 +16,7 @@ The global video surveillance market was valued at $42.94 billion in 2019, and i
 ![image](https://user-images.githubusercontent.com/44000261/120099893-e9579700-c178-11eb-83ba-b4b9facd4c23.png)
 ## Marketing Plan
 
-### S*O strategy : 
-1. Presenting our model to the Basic risk detection system, rapid introduction, and test
-
-### S*T strategy : 
-1. Patent application
-2. Continuous technology enhancement
-
-### W*O strategy : 
-1. Technology test in various external environments
-2. Test in a tablet environment
-
-### W*T strategy : 
-1. Establish a new business model-Take a picture with a mobile phone and apply Super-resolution imaging technology right away, or allow existing photos to be saved by applying Super-resolution imaging technology.
-2. Applied to safety work in other industries
-
-### Future value : 
-- Program can be applied to various units such as more portable devices such as tablets and mobile phones, and drones.
+![image](https://user-images.githubusercontent.com/44000261/120103262-c681ae80-c189-11eb-9843-19d083aca197.png)
 
 ## Difference
 Existing: In the police service, we have a system of recommending routes for accident prediction, dispatch, and priority patrol in accident-prone areas by monitoring cctv security.

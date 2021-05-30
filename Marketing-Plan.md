@@ -15,39 +15,6 @@ The global video surveillance market was valued at $42.94 billion in 2019, and i
 ## SWOT Analysis
 ![image](https://user-images.githubusercontent.com/44000261/120099675-bfea3b80-c177-11eb-819b-aeda8dca85b4.png)
 
-
-### Strength : 
-
-![image](https://user-images.githubusercontent.com/44000261/118773318-ad424d80-b8bf-11eb-8dd5-abdad1870de0.png) 
-1. Unit control with hand sign    
-2. Both-hand control function
-
-![image](https://user-images.githubusercontent.com/44000261/118774063-6739b980-b8c0-11eb-86dc-e746aeb716ca.png)     
-3. Super-resolution image processing
-
-### Weakness : 
-
-![image](https://user-images.githubusercontent.com/44000261/118774881-44f46b80-b8c1-11eb-9557-f7396b3b025e.png) 
-1. Only one type of helper unit - RC Car 
-2. Our ERS program is only available on PC
-3. It has not been tested in a variety of circumstances
-
-### Opportunity : 
-
-![image](https://user-images.githubusercontent.com/44000261/118779486-0d3bf280-b8c6-11eb-88ee-e7f73e2e0873.png)
-
-1. The global CCTV security market is growing, and video and photo processing are becoming more important.
-
-2. Security solutions using CCTV are actively cooperating and developing in terms of policies and technologies.
-
-3. Changes in display and UI due to the resumption of the AR/VR market.
-
-4. Major countries are preparing for the era of metaverse.
- 
-### Threat : 
-
-1. The National Police Agency owns and uses its own security detection system and data.
-
 ## Marketing Plan
 
 ### S*O strategy : 

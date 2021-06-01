@@ -54,6 +54,6 @@
 
 [Input Image] 
 
-<img src="https://user-images.githubusercontent.com/22993697/117601009-1a4f3800-b188-11eb-875e-7ce9c973a81f.jpg" width="40%" height="40%">
+<img src="https://user-images.githubusercontent.com/51084152/120281120-83dbe580-c2f3-11eb-952c-df6594b6edb1.png" width="40%" height="40%">
  
 [Upscaled Image]

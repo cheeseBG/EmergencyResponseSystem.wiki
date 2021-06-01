@@ -42,8 +42,11 @@
 
 ### API
 
-    from lib.sr.SR_edsr import sr_work()
+    from lib.sr.SR_edsr import sr_work
 
+#### sr_work():
+* Parameter : None
+* Return : Save the upscaled image(PNG format)
 
 **Result**
 

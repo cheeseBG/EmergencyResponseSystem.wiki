@@ -14,7 +14,7 @@
 
 <img src="https://user-images.githubusercontent.com/22993697/117603944-2ee2fe80-b18f-11eb-9e97-7108990afb1b.png" width="40%" height="40%">
 
-### API Documentation
+### API
     import lib.handsign.gesture
 
 #### handedness(Float right_wrist_x_coordinates,Float left_wrist_x_coordinates)
@@ -37,3 +37,5 @@
 #### find_gesture(List hand_state_info, String handedness):
 * Parameter : hand_state_info & handedness(both are described above)
 * Return : String (Commands specified 'Mapping result' table)
+
+## SR

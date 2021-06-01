@@ -39,3 +39,40 @@
 * Return : String (Commands specified 'Mapping result' table)
 
 ## SR
+
+**Code**
+
+    from cv2 import dnn_superres
+
+    try:
+        # Create an SR object
+        sr = dnn_superres.DnnSuperResImpl_create()
+
+        # Read image
+        image = cv2.imread('../../image/input.png')
+
+        # Read the desired model
+        path = "EDSR_x3.pb"
+        sr.readModel(path)
+
+        # Set the desired model and scale to get correct pre- and post-processing
+        sr.setModel("edsr", 3)
+
+        # Upscale the image
+        result = sr.upsample(image)
+
+        # Save the image
+        cv2.imwrite("../../image/upscaled.png", result)
+
+    except:
+        print("error")
+
+**Result**
+
+<img src="https://user-images.githubusercontent.com/22993697/117601008-18857480-b188-11eb-9a42-4cb03ff6ada6.jpg" width="40%" height="40%">
+
+[Input Image] 
+
+<img src="https://user-images.githubusercontent.com/22993697/117601009-1a4f3800-b188-11eb-875e-7ce9c973a81f.jpg" width="40%" height="40%">
+ 
+[Upscaled Image]

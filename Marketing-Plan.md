@@ -19,16 +19,20 @@ The global video surveillance market was valued at $42.94 billion in 2019, and i
 ![image](https://user-images.githubusercontent.com/44000261/120103262-c681ae80-c189-11eb-9843-19d083aca197.png)
 
 ## Difference
-Existing: In the police service, we have a system of recommending routes for accident prediction, dispatch, and priority patrol in accident-prone areas by monitoring cctv security.
-In the firefighting service, a firefighter puts a camera on his head and enters a dangerous site.
+existing -
+Firefighting: Directly search the accident area with a camera on your head,
 
-We do cctv security monitoring, unit dispatch, photo capture, and image processing. It is also portable.
+Police: Based on the accident prediction system, the headquarters recommends routes to the patrol police.
 
-The difference is that image processing and portability are possible.
+Both: Simulation training in a virtual environment using AR/VR.
 
-Situations that can be utilized because portability is possible are: 1. Protect personnel by first searching with a unit in a dangerous field of firefighting work.
-2. In this way, the unit's video and photo data can be used as a realistic training DB.
+difference -
+Firefighting: Unit searches the accident area, firefighters observe from outside the scene; Carry it on the spot and control the unit with a hand sign to search the accident area
 
-The use in the entertainment sector is to give consumers a lively experience of hand sign.
+Police: 1. Headquarters sends real-time image-processed captures along with route recommendations, used as a basis for patrol work, 2. Unit dispatches to the scene in some cases
+
+Both: Using the obtained photos and videos for simulation training
+
+Enter: Control the unit with hand sign: A lively hand sign experience
 
 ![image](https://user-images.githubusercontent.com/44000261/118791934-2480dd00-b8d2-11eb-890b-8f201cb8fad6.png)

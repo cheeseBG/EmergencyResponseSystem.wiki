@@ -15,7 +15,7 @@
 <img src="https://user-images.githubusercontent.com/22993697/117603944-2ee2fe80-b18f-11eb-9e97-7108990afb1b.png" width="40%" height="40%">
 
 ### API
-    import lib.handsign.gesture
+    from lib.handsign.gesture import *
 
 #### handedness(Float right_wrist_x_coordinates,Float left_wrist_x_coordinates)
 * Parameter : 'x' coordinates of both wrist
@@ -42,7 +42,7 @@
 
 ### API
 
-    import lib.sr.SR_edsr
+    from lib.sr.SR_edsr import sr_work()
 
 
 **Result**

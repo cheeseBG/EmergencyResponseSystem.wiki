@@ -14,6 +14,7 @@ The global video surveillance market was valued at $42.94 billion in 2019, and i
 
 ## SWOT Analysis
 ![image](https://user-images.githubusercontent.com/44000261/120099893-e9579700-c178-11eb-83ba-b4b9facd4c23.png)
+https://github.com/cheeseBG/EmergencyResponseSystem/issues/new
 ## Marketing Plan
 
 ![image](https://user-images.githubusercontent.com/44000261/120103262-c681ae80-c189-11eb-9843-19d083aca197.png)
